@@ -8,7 +8,7 @@
 ## 🎯 O Problema de Negócio (O Cenário Real)
 O projeto nasceu para sanar uma dor crítica na Administração Regional: uma operação analógica baseada em **processos manuais, senhas em papel e fluxos descentralizados**. 
 
-A falta de um sistema centralizado gerava o deslocamento físico desnecessário de colaboradores, lentidão no atendimento ao cidadão e a completa ausência de métricas em tempo real para a tomada de decisões da gestão.
+A falta de um sistema centralizado gerava o DESLOCAMENTO físico desnecessário de colaboradores, lentidão no atendimento ao cidadão e a completa ausência de métricas em tempo real para a tomada de decisões da gestão.
 
 ## 💡 A Solução: Iniciativa "Papel Zero"
 Desenvolvi um ecossistema digital integrado que digitalizou 100% da operação interna, centralizando ferramentas essenciais e fornecendo inteligência de dados à administração através de três grandes pilares:
